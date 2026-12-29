@@ -1,0 +1,7 @@
+# proxy.ing
+
+Personal Membership costs $99/yr (USD). A permanent personal AI address at <name>.proxy.ing includes Mac-to-iPhone pairing, an encrypted device mesh across Macs, shared Parties, Proxy Pages at /p/<slug>/ and 0% markup on Proxy Credits. Model usage is billed separately.
+
+- [Product](https://proxy.ing/)
+- [Claim an address](https://proxy.ing/proxy-ing/)
+- [Download for macOS](https://api.theproxycompany.com/v1/download)
