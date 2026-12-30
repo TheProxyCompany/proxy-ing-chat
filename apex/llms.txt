@@ -2,7 +2,7 @@
 
 Proxy: a harness for the human.
 
-Personal Membership costs $99/yr (USD). A permanent personal address at <name>.proxy.ing includes Mac-to-iPhone pairing, an encrypted device mesh across Macs, shared Parties, Proxy Pages at /p/<slug>/ and 0% markup on Proxy Credits. Model usage is billed separately.
+Personal Membership costs $99/yr (USD). A permanent personal address at <name>.proxy.ing includes Mac-to-iPhone pairing, an encrypted device mesh across Macs, shared Parties, Proxy Pages at /p/<slug>/ and Proxy Credits billed at underlying provider rates (standard non-member accounts pay provider cost + 15%). Model usage is billed separately.
 
 ## Moves
 
