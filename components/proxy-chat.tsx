@@ -97,7 +97,7 @@ export function ProxyChat() {
       {!isBannerDismissed && (
         <div className="privacy-banner">
           <span>
-            This is someone&apos;s personal AI endpoint. Don&apos;t share sensitive
+            This is someone&apos;s personal Proxy endpoint. Don&apos;t share sensitive
             information.
           </span>
           <button

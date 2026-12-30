@@ -9,7 +9,7 @@ Personal Membership costs $99/yr (USD). A permanent personal address at <name>.p
 A Move is a proposal that waits for the person. It carries the evidence for a decision and the control to carry that decision out. It is for a call that needs their judgment or their authority. Work they already authorized does not wait for another ask. Silence is not approval. Later is not a no. A made Move records the decision. It is not proof the action finished.
 
 Limits:
-- The desktop app requires a Mac (macOS 15+); the download below is for macOS, and the iPhone app pairs to your Mac.
+- The desktop app requires an Apple Silicon Mac (macOS 15+); the download below is for macOS, and the iPhone app pairs to your Mac.
 - A personal address is Personal Membership, $99/yr (USD). Model usage is billed separately.
 - An action that needs the person's authority waits until they grant it.
 
