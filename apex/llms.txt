@@ -1,7 +1,22 @@
 # proxy.ing
 
-Personal Membership costs $99/yr (USD). A permanent personal AI address at <name>.proxy.ing includes Mac-to-iPhone pairing, an encrypted device mesh across Macs, shared Parties, Proxy Pages at /p/<slug>/ and 0% markup on Proxy Credits. Model usage is billed separately.
+Proxy: a harness for the human.
+
+Personal Membership costs $99/yr (USD). A permanent personal address at <name>.proxy.ing includes Mac-to-iPhone pairing, an encrypted device mesh across Macs, shared Parties, Proxy Pages at /p/<slug>/ and Proxy Credits billed at underlying provider rates (standard non-member accounts pay provider cost + 15%). Model usage is billed separately.
+
+## Moves
+
+A Move is a proposal that waits for the person. It carries the evidence for a decision and the control to carry that decision out. It is for a call that needs their judgment or their authority. Work they already authorized does not wait for another ask. Silence is not approval. Later is not a no. A made Move records the decision. It is not proof the action finished.
+
+Limits:
+- The desktop app requires an Apple Silicon Mac (macOS 15+); the download below is for macOS, and the iPhone app pairs to your Mac.
+- A personal address is Personal Membership, $99/yr (USD). Model usage is billed separately.
+- An action that needs the person's authority waits until they grant it.
+
+Open format: https://moves.md/llms.txt
+Skill: https://raw.githubusercontent.com/TheProxyCompany/skills/main/skills/proxy-moves/SKILL.md
 
 - [Product](https://proxy.ing/)
 - [Claim an address](https://proxy.ing/proxy-ing/)
 - [Download for macOS](https://api.theproxycompany.com/v1/download)
+- [Moves](https://moves.md/llms.txt)
